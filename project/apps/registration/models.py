@@ -172,6 +172,7 @@ class Assignment(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
@@ -451,6 +452,7 @@ class Contest(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
@@ -894,6 +896,7 @@ class Entry(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
@@ -1630,6 +1633,7 @@ class Session(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),

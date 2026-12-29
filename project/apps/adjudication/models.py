@@ -318,6 +318,7 @@ class Appearance(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
@@ -2240,6 +2241,7 @@ class Panelist(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
@@ -2744,6 +2746,7 @@ class Round(TimeStampedModel):
         715: "Area 4", # HI
         720: "Area 5", # HI
         725: "Area 6", # HI
+        730: "Area 7", # HI
 
         750: "Victorian", # BHA
         755: "Western", # BHA
@@ -2802,6 +2805,7 @@ class Round(TimeStampedModel):
             (715, 'area4', 'AREA4'),
             (720, 'area5', 'AREA5'),
             (725, 'area6', 'AREA6'),
+            (730, 'area7', 'AREA7'),
         ]),
         ('BHA', [
             (515, 'bha', 'BHA'),
