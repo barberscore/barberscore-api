@@ -163,6 +163,7 @@ DISTRICT_DEFAULT_LOGOS = {
     715: 'media/global/logos/barbershop-harmony-society.jpg', # HI - Area 4
     720: 'media/global/logos/barbershop-harmony-society.jpg', # HI - Area 5
     725: 'media/global/logos/barbershop-harmony-society.jpg', # HI - Area 6
+    730: 'media/global/logos/barbershop-harmony-society.jpg', # HI - Area 7
 
     510: 'media/global/logos/barbershop-harmony-society.jpg', # BABS
     515: 'media/global/logos/barbershop-harmony-society.jpg', # BHA
